@@ -1,27 +1,133 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/700.css';
 
-/* You can override the default Infima variables here. */
-:root {
-  --ifm-color-primary: #1f72e1;
-  --ifm-color-primary-dark: #1b67cb;
-  --ifm-color-primary-darker: #1a61c0;
-  --ifm-color-primary-darkest: #15509e;
-  --ifm-color-primary-light: #3680e4;
-  --ifm-color-primary-lighter: #4187e6;
-  --ifm-color-primary-lightest: #639dea;
+:root,
+[data-theme='dark'] {
+  --ms-bg: #0a0e24;
+  --ms-surface: #111638;
+  --ms-surface-2: #171d47;
+  --ms-border: #262d5c;
+  --ms-text: #f4f6ff;
+  --ms-muted: #b9bfdc;
+
+  --ms-cyan: #22d3ee;
+  --ms-pink: #ff3ea5;
+  --ms-lime: #b6f23d;
+  --ms-purple: #a78bfa;
+  --ms-amber: #fbbf24;
+
+  --ifm-color-primary: #22d3ee;
+  --ifm-color-primary-dark: #12c3de;
+  --ifm-color-primary-darker: #11b8d1;
+  --ifm-color-primary-darkest: #0e98ac;
+  --ifm-color-primary-light: #3fd9f0;
+  --ifm-color-primary-lighter: #4ddcf1;
+  --ifm-color-primary-lightest: #77e4f4;
+
+  --ifm-background-color: var(--ms-bg);
+  --ifm-background-surface-color: var(--ms-surface);
+  --ifm-font-color-base: var(--ms-text);
+  --ifm-color-content-secondary: var(--ms-muted);
+  --ifm-toc-border-color: var(--ms-border);
+  --ifm-hr-border-color: var(--ms-border);
+  --ifm-color-emphasis-300: var(--ms-border);
+
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --ifm-heading-font-weight: 700;
+
+  --ifm-navbar-background-color: rgba(10, 14, 36, 0.85);
+  --ifm-navbar-shadow: 0 1px 0 var(--ms-border);
+  --ifm-footer-background-color: #070a1b;
+  --ifm-footer-link-color: var(--ms-muted);
+  --ifm-footer-link-hover-color: var(--ms-cyan);
+  --ifm-footer-title-color: var(--ms-text);
+
+  --ifm-code-background: var(--ms-surface-2);
+  --ifm-button-border-radius: 999px;
+  --docusaurus-highlighted-code-line-bg: rgba(34, 211, 238, 0.12);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #f6711f;
-  --ifm-color-primary-dark: #f0610a;
-  --ifm-color-primary-darker: #e25c09;
-  --ifm-color-primary-darkest: #ba4c07;
-  --ifm-color-primary-light: #f7823a;
-  --ifm-color-primary-lighter: #f88a47;
-  --ifm-color-primary-lightest: #f9a46f;
+body {
+  background-color: var(--ms-bg);
+}
+
+.navbar {
+  backdrop-filter: blur(8px);
+}
+
+.navbar__title {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: var(--ms-cyan);
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+}
+
+.footer--dark {
+  border-top: 1px solid var(--ms-border);
+}
+
+.footer__copyright {
+  font-family: var(--ifm-heading-font-family);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--ms-cyan);
+}
+
+.markdown h1,
+.markdown h2 {
+  font-family: var(--ifm-heading-font-family);
+}
+
+.markdown h1 {
+  text-shadow: 0 0 24px rgba(255, 62, 165, 0.25);
+}
+
+.markdown a {
+  color: var(--ms-cyan);
+}
+
+.markdown a:hover {
+  color: var(--ms-pink);
+}
+
+.menu__link--active {
+  color: var(--ms-cyan);
+}
+
+.button--primary {
+  color: var(--ms-bg);
+  font-family: var(--ifm-heading-font-family);
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.55);
+}
+
+.button--primary:hover {
+  color: var(--ms-bg);
+  box-shadow: 0 0 28px rgba(34, 211, 238, 0.85);
+}
+
+.button--outline.button--secondary {
+  color: var(--ms-pink);
+  border-color: var(--ms-pink);
+  box-shadow: 0 0 14px rgba(255, 62, 165, 0.4);
+}
+
+.button--outline.button--secondary:hover {
+  color: var(--ms-bg);
+  background-color: var(--ms-pink);
+}
+
+.card,
+.theme-doc-card {
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-border);
 }

@@ -1,0 +1,81 @@
+.icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.6rem;
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+}
+
+.icon {
+  --neon: var(--ms-cyan);
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 2px solid var(--neon);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.04), transparent 70%);
+  box-shadow: 0 0 14px var(--neon), inset 0 0 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.icon:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 26px var(--neon), inset 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.icon svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: var(--neon);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 4px var(--neon));
+}
+
+.cyan {
+  --neon: var(--ms-cyan);
+}
+
+.pink {
+  --neon: var(--ms-pink);
+}
+
+.lime {
+  --neon: var(--ms-lime);
+}
+
+.purple {
+  --neon: var(--ms-purple);
+}
+
+@media screen and (max-width: 600px) {
+  .icons {
+    gap: 1rem;
+  }
+
+  .icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .icon svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon {
+    transition: none;
+  }
+
+  .icon:hover {
+    transform: none;
+  }
+}

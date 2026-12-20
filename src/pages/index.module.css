@@ -1,23 +1,57 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
+.hero {
   position: relative;
   overflow: hidden;
+  min-height: calc(100vh - var(--ifm-navbar-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(167, 139, 250, 0.10), transparent 60%),
+    var(--ms-bg);
+  text-align: center;
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.kicker {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--ms-cyan);
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-family: var(--ifm-heading-font-family);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.1;
+  color: var(--ms-text);
+  margin-bottom: 1rem;
+}
+
+.accent {
+  color: var(--ms-pink);
+  text-shadow: 0 0 18px rgba(255, 62, 165, 0.65);
+}
+
+.subtitle {
+  color: var(--ms-muted);
+  font-size: 1.15rem;
+  margin: 0;
 }
 
 .buttons {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
   justify-content: center;
+  margin-top: 3rem;
 }
