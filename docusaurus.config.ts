@@ -8,14 +8,13 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://mobisync.eu',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'takecontrolsoft', // Usually your GitHub org/user name.
   projectName: 'mobisync', // Usually your repo name.
 
   onBrokenLinks: 'throw',
@@ -46,10 +45,6 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/takecontrolsoft/mobisync/tree/main/docs/',
         },
         blog: {
           blogTitle: 'Mobi Sync Blog',
@@ -58,10 +53,6 @@ const config: Config = {
           blogSidebarTitle: 'Posts',
           blogSidebarCount: 'ALL',
           showReadingTime: false,
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/takecontrolsoft/mobisync/tree/main/blog/',
        },
         theme: {
           customCss: './src/css/custom.css',
@@ -91,11 +82,6 @@ const config: Config = {
           label: 'Tutorial',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
-        {
-          href: 'https://github.com/takecontrolsoft/mobisync',
-          label: 'GitHub',
-          position: 'right',
-        },
       ],
     },
     footer: {
@@ -118,12 +104,8 @@ const config: Config = {
           title: 'Links',
           items: [
             {
-              label: 'Take control - SI',
-              href: 'https://takecontrolsoft.eu',
-            },
-            {
-              label: 'Linked In',
-              href: 'https://www.linkedin.com/company/take-control-si',
+              label: 'Facebook',
+              href: 'https://www.facebook.com/profile.php?id=61597136447267',
             },
           ],
         },
@@ -134,14 +116,10 @@ const config: Config = {
               label: 'Announcements',
               to: '/blog',
             },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/takecontrolsoft',
-            },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Mobi Sync, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} MobiSync.eu`,
     },
     prism: {
       theme: prismThemes.github,

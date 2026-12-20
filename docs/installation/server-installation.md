@@ -8,9 +8,7 @@ Mobi Sync server installation is needed, because the client applications communi
 ## Installation instructions
 ### Download Mobi Sync Server 
 
-* Go to the latest release in the repository and find the Assets at the end of the page
-https://github.com/takecontrolsoft/sync_server/releases/latest. 
-Download the latest release binary for your environment architecture.
+* Download the latest release binary for your environment architecture.
 ![release assets](latest_release.png)
 
 
@@ -44,7 +42,7 @@ the parameters are:
         Make sure the server process has read/write access to this location.
   * `-n` - Log level. 
         If not set, the log level will be set to `Info` by default.
-        Allowed values are from 0 to 6 and correspond to the [LogLevels](https://pkg.go.dev/github.com/takecontrolsoft/go_multi_log/logger/levels#LogLevel) defined is [go_multi_log](https://pkg.go.dev/github.com/takecontrolsoft/go_multi_log) package.
+        Allowed values are from 0 to 6.
         
 
 ### Setup as a service
