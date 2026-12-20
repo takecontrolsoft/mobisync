@@ -69,7 +69,7 @@ You agree to indemnify, defend and hold us harmless, from and against any and al
 Failure to enforce any of the provisions set out in these Terms and Conditions and any Agreement, or failure to exercise any option to terminate, shall not be construed as waiver of such provisions and shall not affect the validity of these Terms and Conditions or of any Agreement or any part thereof, or the right thereafter to enforce each and every provision.
 
 ## 17. Entire agreement
-These Terms and Conditions shall constitute the entire agreement between you and Take Control – Software and Infrastructure EOOD in relation to your use of this website.
+These Terms and Conditions shall constitute the entire agreement between you and MobiSync.eu in relation to your use of this website.
 
 ## 18. Updating of these Terms and conditions
 We may update these Terms and Conditions from time to time. It is your obligation to periodically check these Terms and Conditions for changes or updates. The date provided at the beginning of these Terms and Conditions is the latest revision date. Changes to these Terms and Conditions will become effective upon such changes being posted to this website. Your continued use of this website following the posting of changes or updates will be considered notice of your acceptance to abide by and be bound by these Terms and Conditions.
@@ -78,8 +78,4 @@ We may update these Terms and Conditions from time to time. It is your obligatio
 These Terms and Conditions shall be governed by the laws of Bulgaria. Any disputes relating to these Terms and Conditions shall be subject to the jurisdiction of the courts of Bulgaria. If any part or provision of these Terms and Conditions is found by a court or other authority to be invalid and/or unenforceable under applicable law, such part or provision will be modified, deleted and/or enforced to the maximum extent permissible so as to give effect to the intent of these Terms and Conditions. The other provisions will not be affected.
 
 ## 20. Contact information
-This website is owned and operated by Take Control – Software and Infrastructure EOOD.
-
-You may contact us regarding these Terms and Conditions by writing or emailing us at the following address:<br /> 
-site@takecontrolsoft.eu<br /> 
-Mladost 4, Sofia, 1715
+This website is owned and operated by MobiSync.eu.

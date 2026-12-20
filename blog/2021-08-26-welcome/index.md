@@ -1,7 +1,7 @@
 ---
 slug: welcome
 title: Welcome
-authors: takecontrolsoft
+authors: mobisync
 ---
 
 Welcome to Mobi Sync - an NOT cloud solution for home servers.
