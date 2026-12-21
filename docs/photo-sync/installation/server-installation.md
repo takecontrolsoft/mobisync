@@ -1,4 +1,5 @@
 ---
+slug: /installation/server-installation
 title: Mobi Sync Server Installation
 sidebar_position: 2
 ---

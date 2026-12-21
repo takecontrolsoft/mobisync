@@ -1,0 +1,8 @@
+{
+  "label": "Photo & Video Sync",
+  "position": 2,
+  "link": {
+    "type": "doc",
+    "id": "photo-sync/getting-started"
+  }
+}

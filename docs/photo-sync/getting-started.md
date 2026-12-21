@@ -1,7 +1,8 @@
 ---
 sidebar_position: 1
+title: Getting started
 ---
-# Tutorial Intro
+# Photo & Video Sync
 
 Let's discover **Mobi Sync in less than 5 minutes**.
 

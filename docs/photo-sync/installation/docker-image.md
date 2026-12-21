@@ -1,4 +1,5 @@
 ---
+slug: /installation/docker-image
 title: Docker image of Mobi Sync Server
 sidebar_position: 3
 ---
