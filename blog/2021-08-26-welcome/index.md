@@ -4,7 +4,7 @@ title: Welcome
 authors: mobisync
 ---
 
-Welcome to Mobi Sync - an NOT cloud solution for home servers.
+Welcome to MobiSync - an NOT cloud solution for home servers.
 Photo and Video file transfer automatically.
 
-![Mobi Sync](../../static/img/mobisync-social-card.jpg)
+![MobiSync](../../static/img/mobisync-social-card.jpg)

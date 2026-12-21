@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Mobi Sync',
+  title: 'MobiSync',
   tagline: 'Wireless sync from devices to home server',
   favicon: 'img/favicon.ico',
 
@@ -17,8 +17,16 @@ const config: Config = {
   // If you aren't using GitHub pages, you don't need these.
   projectName: 'mobisync', // Usually your repo name.
 
+  customFields: {
+    videosUrl: 'https://www.youtube.com/@mobisync-eu',
+  },
+
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -30,9 +38,16 @@ const config: Config = {
 
   headTags: [
     {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        href: '/img/apple-touch-icon.png',
+      },
+    },
+    {
       tagName: 'script',
       attributes: {
-        src: 'https://monitordash.takecontrolsoft.eu/js/md-track.js',
+        src: 'https://monitordash.mobisync.eu/js/md-track.js',
         'data-site': 'MS-092039TC',
         defer: 'true',
       },
@@ -47,8 +62,8 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
         },
         blog: {
-          blogTitle: 'Mobi Sync Blog',
-          blogDescription: 'Mobi Sync announcements',
+          blogTitle: 'MobiSync Blog',
+          blogDescription: 'MobiSync announcements',
           postsPerPage: 'ALL',
           blogSidebarTitle: 'Posts',
           blogSidebarCount: 'ALL',
@@ -74,17 +89,17 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/mobisync-social-card.jpg',
     navbar: {
-      title: 'Mobi Sync',
+      title: 'MobiSync',
       logo: {
-        alt: 'Mobi Sync Logo',
-        src: 'img/logo.svg',
+        alt: 'MobiSync Logo',
+        src: 'img/logo.png',
       },
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Docs',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
       ],
@@ -96,7 +111,7 @@ const config: Config = {
           title: 'Documentation',
           items: [
             {
-              label: 'Tutorial',
+              label: 'Docs',
               to: '/docs/intro',
             },
             {

@@ -1,0 +1,8 @@
+{
+  "label": "MonitorDash",
+  "position": 3,
+  "link": {
+    "type": "doc",
+    "id": "monitor-dash/overview"
+  }
+}

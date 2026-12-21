@@ -1,17 +1,18 @@
 ---
 sidebar_position: 1
+title: MobiSync apps
+slug: /intro
 ---
-# Tutorial Intro
 
-Let's discover **Mobi Sync in less than 5 minutes**.
+# MobiSync apps
 
-Download and install: [client app](installation/msc1.0.9.4.apk)
+MobiSync builds apps that keep people and their things connected. Each app has its own section in this documentation.
 
-## Getting Started
+| App | What it does | Start here |
+|---|---|---|
+| **Photo & Video Sync** | Sends the photos and videos from your phones, tablets and computers to your own home server, automatically and without a cloud. | [Getting started](photo-sync/getting-started.md) |
+| **MonitorDash** | One panel for your websites: uptime and SSL monitoring, visit analytics, SEO audits and a check of your backups. | [Overview](monitor-dash/overview.md) |
 
-Get started by **running a new server**.
-Look at the [installation instructions](/docs/category/installation).
+## Help
 
-### What you'll need
-
-- Desktop or server machine - Windows, Mac or Linux
+Each app has its own way to ask a question: in MonitorDash use **Support** in the menu. News and short videos are on our [Facebook page](https://www.facebook.com/profile.php?id=61597136447267) and [YouTube channel](https://www.youtube.com/@mobisync-eu).

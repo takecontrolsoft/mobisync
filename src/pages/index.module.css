@@ -55,3 +55,27 @@
   justify-content: center;
   margin-top: 3rem;
 }
+
+.videos {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffffff;
+  background-color: var(--ms-pink);
+  border-color: var(--ms-pink);
+  font-family: var(--ifm-heading-font-family);
+  box-shadow: 0 0 18px rgba(255, 62, 165, 0.6);
+}
+
+.videos:hover {
+  color: #ffffff;
+  background-color: #ff5cb4;
+  border-color: #ff5cb4;
+  box-shadow: 0 0 28px rgba(255, 62, 165, 0.9);
+}
+
+.playIcon {
+  width: 1.1em;
+  height: 1.1em;
+  fill: currentColor;
+}
