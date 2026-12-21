@@ -1,13 +1,13 @@
 ---
 slug: /installation/server-installation
-title: Mobi Sync Server Installation
+title: MobiSync Server Installation
 sidebar_position: 2
 ---
-# Mobi Sync Server overview
-Mobi Sync server installation is needed, because the client applications communicate with that server and send files to Mobi Sync Server. The server should be installed on a machine that is non-stop working. It supports different architectures and doesn't require a lot of resources. Mobi Sync Server is designed to use the minimum of memory, even though the uploaded files could exceed 2GB. For this reason Mobi Sync Server could be installed on a NAS, Raspberry PI ot other single-board computer, Windows core, Windows, Linux, MAC with Intel and Silicon Apple processors and other devices. The important requirement is the server to have write permissions to a disk with enough space for saving the images, photos and videos there. Follow the instructions here to setup the server.
+# MobiSync Server overview
+MobiSync server installation is needed, because the client applications communicate with that server and send files to MobiSync Server. The server should be installed on a machine that is non-stop working. It supports different architectures and doesn't require a lot of resources. MobiSync Server is designed to use the minimum of memory, even though the uploaded files could exceed 2GB. For this reason MobiSync Server could be installed on a NAS, Raspberry PI ot other single-board computer, Windows core, Windows, Linux, MAC with Intel and Silicon Apple processors and other devices. The important requirement is the server to have write permissions to a disk with enough space for saving the images, photos and videos there. Follow the instructions here to setup the server.
 
 ## Installation instructions
-### Download Mobi Sync Server 
+### Download MobiSync Server 
 
 * Download the latest release binary for your environment architecture.
 ![release assets](latest_release.png)
@@ -19,7 +19,7 @@ Here is an example for linux:
   chmod +x sync_server
 ```
 
-### Start Mobi Sync Server
+### Start MobiSync Server
 * Create folders for storing `photos` and `logs`.
 
   * The folder for photos is a mandatory argument when running the server.
@@ -50,6 +50,6 @@ the parameters are:
 It is recommended the server to be configured to work as a service, so that it to be started again in case the host machine reboots. The service configuration depends on the server operation system.
 
 ### Send server address
-Get the local network IP address of the machine and the sync server port number. Then build and send the server address to all the users so that they will configure the Server address in their Mobi Sync Client Apps on each device that need to ne synced.
+Get the local network IP address of the machine and the sync server port number. Then build and send the server address to all the users so that they will configure the Server address in their MobiSync Client Apps on each device that need to ne synced.
 An example could be: `http://192.168.1.51:3000`
 

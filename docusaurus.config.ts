@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Mobi Sync',
+  title: 'MobiSync',
   tagline: 'Wireless sync from devices to home server',
   favicon: 'img/favicon.ico',
 
@@ -62,8 +62,8 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
         },
         blog: {
-          blogTitle: 'Mobi Sync Blog',
-          blogDescription: 'Mobi Sync announcements',
+          blogTitle: 'MobiSync Blog',
+          blogDescription: 'MobiSync announcements',
           postsPerPage: 'ALL',
           blogSidebarTitle: 'Posts',
           blogSidebarCount: 'ALL',
@@ -89,9 +89,9 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/mobisync-social-card.jpg',
     navbar: {
-      title: 'Mobi Sync',
+      title: 'MobiSync',
       logo: {
-        alt: 'Mobi Sync Logo',
+        alt: 'MobiSync Logo',
         src: 'img/logo.png',
       },
       items: [

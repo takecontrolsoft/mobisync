@@ -4,7 +4,7 @@ title: Getting started
 ---
 # Photo & Video Sync
 
-Let's discover **Mobi Sync in less than 5 minutes**.
+Let's discover **MobiSync in less than 5 minutes**.
 
 Download and install: [client app](installation/msc1.0.9.4.apk)
 

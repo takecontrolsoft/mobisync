@@ -1,12 +1,12 @@
 ---
 slug: /installation/docker-image
-title: Docker image of Mobi Sync Server
+title: Docker image of MobiSync Server
 sidebar_position: 3
 ---
-# Docker image of Mobi Sync Server
- Mobi Sync server is possible to be run as a docker instance.
+# Docker image of MobiSync Server
+ MobiSync server is possible to be run as a docker instance.
  
- Running an instance `sync_server` image will allow the client applications to communicate and send files to Mobi Sync Server. An instance of docker image can be installed on OS that supports running amd64 images and has docker daemon installed and working.
+ Running an instance `sync_server` image will allow the client applications to communicate and send files to MobiSync Server. An instance of docker image can be installed on OS that supports running amd64 images and has docker daemon installed and working.
  The image provides a volume that can be mapped to an external storage with enough space for saving the images, photos and videos there. Follow the instructions here to setup the docked instance.
 
 ## Running sync_server from docker image
