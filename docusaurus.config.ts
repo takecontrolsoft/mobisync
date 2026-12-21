@@ -32,7 +32,7 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: {
-        src: 'https://monitordash.takecontrolsoft.eu/js/md-track.js',
+        src: 'https://monitordash.mobisync.eu/js/md-track.js',
         'data-site': 'MS-092039TC',
         defer: 'true',
       },
