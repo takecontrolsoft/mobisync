@@ -17,6 +17,10 @@ const config: Config = {
   // If you aren't using GitHub pages, you don't need these.
   projectName: 'mobisync', // Usually your repo name.
 
+  customFields: {
+    videosUrl: 'https://www.youtube.com/@mobisync-eu',
+  },
+
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
@@ -29,6 +33,13 @@ const config: Config = {
   },
 
   headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        href: '/img/apple-touch-icon.png',
+      },
+    },
     {
       tagName: 'script',
       attributes: {
@@ -77,7 +88,7 @@ const config: Config = {
       title: 'Mobi Sync',
       logo: {
         alt: 'Mobi Sync Logo',
-        src: 'img/logo.svg',
+        src: 'img/logo.png',
       },
       items: [
         {

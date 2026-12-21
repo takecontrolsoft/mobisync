@@ -9,6 +9,8 @@ import StarField from '@site/src/components/StarField';
 import styles from './index.module.css';
 
 function HomepageHeader() {
+  const {siteConfig} = useDocusaurusContext();
+  const videosUrl = siteConfig.customFields?.videosUrl as string;
   return (
     <header className={styles.hero}>
       <StarField />
@@ -23,8 +25,11 @@ function HomepageHeader() {
           <Link className="button button--primary button--lg" to="/docs/intro">
             Getting started
           </Link>
-          <Link className="button button--outline button--secondary button--lg" to="/blog">
-            News
+          <Link className={`button button--lg ${styles.videos}`} href={videosUrl}>
+            <svg className={styles.playIcon} viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5.5v13l11-6.5z" />
+            </svg>
+            Videos
           </Link>
         </div>
       </div>
